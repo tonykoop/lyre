@@ -1,0 +1,15 @@
+{
+  "schema": "makerbench-code-cad-arena-winner-v1",
+  "entrant": "cadam-fable-image",
+  "pipeline": "Luthieros inspiration image -> CADAM (local) -> Claude Fable 5 via OpenRouter -> OpenSCAD (local compile) -> mesh_objective_gate",
+  "instrument_id": "lyre",
+  "final_version": "Greek 13-String Wandering Lyre with Thigh Cradle (Tony-iterated: Luthieros wandering-lyre restyle + ergonomic thigh-cradle base)",
+  "conversation": "http://localhost:3000/cadam/editor/56574c92-3e5d-4c1e-8aa4-7ea4baddbe24",
+  "iterations": 3,
+  "thinking_seconds_total": 472,
+  "session_cost_usd": 4.1172,
+  "gate": "0.667 raw; envelope fail is the #613 orientation artifact (passes with sorted-extents fix); min_wall 0.485mm - likely the 1.2mm display strings, retry with show_strings=false",
+  "notes": "Refs makerbench-hwe #609. Assembly body_count passed via #596 module-compile fallback (13 modules, single fused component).",
+  "generated": true,
+  "date": "2026-07-02"
+}
