@@ -1,0 +1,273 @@
+{
+  "instrument": "Greek lyre with thigh saddle",
+  "revision": "lyre-A",
+  "maturity": "L1",
+  "sources": {
+    "step": {
+      "file": "lyre-assembly.step",
+      "sha256": "9c7cab2cc6f31382b31febd45ee3c7421416e71b607fd7a6650aeb296e82d833"
+    },
+    "HANDOFF": {
+      "file": "HANDOFF.md",
+      "sha256": "e11e543d2094f7fce51f0e28b5ec9f8fc34792b1c35b3e80d4a8507515a05277"
+    },
+    "build-plan": {
+      "file": "build-plan.md",
+      "sha256": "62f900c004265cb9da5ede8537b8de6d33ad822a884e0dfb260af5e5b3e5d46b"
+    },
+    "geometry-report": {
+      "file": "geometry-report.txt",
+      "sha256": "e5e76706c8b5b4d3d687b6ae46923e33723a8a308675f6109918491619e6c9e8"
+    },
+    "views": {
+      "file": "views.png",
+      "sha256": "82917e0aa34e96e75a604644f6a3201ee92797eafe58229a35e62487f94c2a16"
+    },
+    "arm.part": {
+      "file": "source/arm.part.txt",
+      "sha256": "565a2fa65568352f52693710a23176c904082f1d9fbf4c05abf1e73c9284f997"
+    },
+    "arm_pull.test": {
+      "file": "source/arm_pull.test.txt",
+      "sha256": "5d4123cb46199e1f9807c4188bfcbf5c6b3e4fbcb53e676d9b73ad95c3985385"
+    },
+    "back.part": {
+      "file": "source/back.part.txt",
+      "sha256": "5b72472657c7bac635dc52c073899cfd0fbd77c237730fe4b5f7d227536071ad"
+    },
+    "base.part": {
+      "file": "source/base.part.txt",
+      "sha256": "5cfa0beac656b91cb7a7f8434b8dae7be8cc7f76ad2c87f2e355b8e134ce8e27"
+    },
+    "bone_strip.part": {
+      "file": "source/bone_strip.part.txt",
+      "sha256": "eeeb3eabe102ea48dacc12bb916267f4c46ecf9d1306deffd121067cd382e3d9"
+    },
+    "brace.part": {
+      "file": "source/brace.part.txt",
+      "sha256": "011d9fd69d7b37cbeb512dcb4460012d02a2799e88bb5f85b3166a12cf0f3abd"
+    },
+    "bridge.part": {
+      "file": "source/bridge.part.txt",
+      "sha256": "12fb22bbf9fe80e5347f1de3787eb5fb361ed4243f65bef570f18f8a2194deb1"
+    },
+    "build_it.tab": {
+      "file": "source/build_it.tab.txt",
+      "sha256": "b2034995dc39c2723f75392c1f411f4b49b774a62eaa312334ec4cb95e4fe098"
+    },
+    "change": {
+      "file": "source/change.json",
+      "sha256": "ca15dd9295b290e8ed615727e22c4c1d3713874765ad5215b1b8129a8bdd1a9c"
+    },
+    "design": {
+      "file": "source/design.json",
+      "sha256": "46941e18fbec49defdf1801875cb95825095c7c6656d7196c16133df60cadcbf"
+    },
+    "dowel.part": {
+      "file": "source/dowel.part.txt",
+      "sha256": "93a54f2b007c999f02e067f4c4f99048fb58bcf6557a05736f15ef444fe0f3c1"
+    },
+    "frame_dowel.part": {
+      "file": "source/frame_dowel.part.txt",
+      "sha256": "029197cea4bb6a715976d16f2e9f3bba203a36c2722d5294189f1d7f8314393e"
+    },
+    "frame_joint.test": {
+      "file": "source/frame_joint.test.txt",
+      "sha256": "8b65a3c64c5f44932d42fd9d3bc9d55e8721229ac2a720cb0ce4847b993a5d4d"
+    },
+    "hook.part": {
+      "file": "source/hook.part.txt",
+      "sha256": "4cdce64d34b0ce2d87ab79ce554da84645b4798036be2c0f0af934e2d016bd84"
+    },
+    "lashing.part": {
+      "file": "source/lashing.part.txt",
+      "sha256": "e22a58f92b1f465403195276db15641c1b047e76d365d67116bb34a0dee0a62a"
+    },
+    "main.asm": {
+      "file": "source/main.asm.txt",
+      "sha256": "6bf543288bf7e2cb15b685aeb5d2efa411201399786722d9f2b264687ed9173d"
+    },
+    "nut_strip.part": {
+      "file": "source/nut_strip.part.txt",
+      "sha256": "cb5a1f67d14e953d981a94b76744e43368f69071a5ace4616e2b50c74dd722fa"
+    },
+    "pad.part": {
+      "file": "source/pad.part.txt",
+      "sha256": "9b0b2699c9a30c1c1a3f3994b2e78b84ea54edf28f683e7c3ef912b5863712f0"
+    },
+    "peg.part": {
+      "file": "source/peg.part.txt",
+      "sha256": "bf912c3d5d449a3aba9373015992b2cf6cb3ac184e3848707c9d00c9b99cb01e"
+    },
+    "shell.part": {
+      "file": "source/shell.part.txt",
+      "sha256": "3d0e5f78cc724e77a4b47c49f9c2a1a748294df9dac4be8d4f04cb966c1cdac3"
+    },
+    "side.part": {
+      "file": "source/side.part.txt",
+      "sha256": "b1eac9f8cff4ad9536d16104b78e479bcfcef1dfbd561f68651bf51782ae8772"
+    },
+    "socket.test": {
+      "file": "source/socket.test.txt",
+      "sha256": "852ebdb9bc49ecc6f90b2193a6cc9eca6c205914691ba31aff30e040e82b865e"
+    },
+    "soundboard.part": {
+      "file": "source/soundboard.part.txt",
+      "sha256": "90e116b05237f9e8e6ba1862e44a0db947e8ec5b11caba17c9e574e1ed4e2006"
+    },
+    "soundboard.test": {
+      "file": "source/soundboard.test.txt",
+      "sha256": "8ab294c6820dad125f73a2d5e9cc33beca1ab8d073c7197c905e2b8d7c2922b3"
+    },
+    "string.part": {
+      "file": "source/string.part.txt",
+      "sha256": "6b6772b3d39e85206e76d30aadf036ee7d75a08a9e45d1ef871bc1189fe67659"
+    },
+    "tail_bar.part": {
+      "file": "source/tail_bar.part.txt",
+      "sha256": "153985f2aac8829d7475c68e3a53fd186ced2f56a5d176c6476140fccff03fca"
+    },
+    "top.part": {
+      "file": "source/top.part.txt",
+      "sha256": "9562c7d650ca0fe226d0d659513c77a80304cf473260348327444d9059cd665e"
+    },
+    "try_it.tab": {
+      "file": "source/try_it.tab.txt",
+      "sha256": "0e928398b5ba7a74eeec37fe59f3f66e58352df4825bd778b388030806a3e8d9"
+    },
+    "yoke.part": {
+      "file": "source/yoke.part.txt",
+      "sha256": "c40a60236ea1e2cd0b7e2baa8754272a3b5cd8d1ae92f4851d5b59c0b64d7501"
+    },
+    "yoke_pull.test": {
+      "file": "source/yoke_pull.test.txt",
+      "sha256": "3188e729913b9fbe57731fed666932847b71cc74c63bf4e19452417faf156f57"
+    }
+  },
+  "scope": "REVISE. Proceed with dimension checks and unloaded mockups only. Preserve the brace alignment and staged tuning inspections. Verified 35 hashes, read views and build sequence, reconstructed loads before opening setups. OCP found 55 valid solid occurrences in 19 products. Yoke length confirms mm. Pair IDs use STEP path 1.n. See work/fit.txt, bore.txt and loads.txt. Axes +x treble, +y rear, +z up.",
+  "limitations": "Frozen default only. No native rebuild, complete tolerance or motion sweep, shop inspection, solved tests or physical evidence. Simulated plucks do not verify tone. No previous ledger for the flowing-top change. No build approval.",
+  "next_test": "Compare the specified through pilot against a full-size taper section at both indexes before cutting maple. Stop if any required bearing lies inside the pilot envelope. Qualify the revised setup on scrap before using finished stock.",
+  "findings": [
+    {
+      "id": "LY01",
+      "severity": "blocker",
+      "status": "needs-test",
+      "title": "Tail hook has little calculated bending reserve",
+      "location": "1.19–21 into 1.1 through 1.15 · hook.part, assembly 10, 24–28",
+      "evidence": "Equilibrium gives about 234 and 244 N upward at the two hooks. At the first basswood support the treble leg sees about 2.98 N·m, or 281 MPa nominal bending on Ø4.7625 against the source’s 300 MPa yield. One semitone high across the set multiplies demand by 1.122. No hook test supplied. STEP shows 0.90 mm free bar travel to nearest hook surface and 0.40 mm spruce clearance on the left.",
+      "impact": "A bent hook or crushed bore could release the bar near the player. First candidate under overload, with actual failure order unresolved.",
+      "action": "Require a qualified check of formed stock, bend, bearing and retention before tension. Specify the service limit and revise the anchorage if margin is inadequate.",
+      "test": "Demonstrate agreed reserve for uneven tuning and overload, no permanent set, migration, crushing or panel contact in a guarded representative joint trial."
+    },
+    {
+      "id": "LY02",
+      "severity": "blocker",
+      "status": "open",
+      "title": "Pilot removes the small end of the taper",
+      "location": "1.24, 1.28–40 · yoke step 3, peg step 2, assembly 20–21",
+      "evidence": "13 STEP cones. Source Ø8.45 starts 4 mm above the crown. Over 45.275 mm at 1.432° half-angle the axial exit is Ø6.19, about Ø6.20 at the curved lip. A ¼ in through pilot is Ø6.35. A blind pilot could avoid this but lacks a stop. STEP gaps to 1.28 and 1.29 are 0.025 mm, consistent with display clearance.",
+      "impact": "Reaming cannot restore removed wood. Reduced bearing may let pegs creep or invite excessive seating force.",
+      "action": "Define pilot depth and diameter compatible with the actual reamer, contact bands and seating travel. Index a clamped anti-roll cradle to flats and center, seven at 20° and six at 68° from upright, each row 31.75 mm pitch with 15.875 offset. Provide exit backing and clear reamer, chuck and clamps at both indexes.",
+      "test": "On scrap verify both axes, exit stock, taper transfer, eye and three-turn clearance after seating. Sweep neighboring grips and fingers through full turns and verify holding torque."
+    },
+    {
+      "id": "LY03",
+      "severity": "blocker",
+      "status": "open",
+      "title": "Socket mark and workholding are undefined on square stock",
+      "location": "1.2–3, 1.22–23 · side steps 1–4, assembly 11–13",
+      "evidence": "Mark is requested before arm trial. Source mouth x=±113, y=33.3375, z=276 mm is a virtual plane. STEP socket wall reaches z=287.17. With a full 266.7 mm blank above z=41.275, center entry shifts outward 1.96 mm and travel to CAD floor is about 95.8 mm. Ø35.025 bore ends at y=50.85, only 0.744 mm before the lamination seam. Matched nominal bit and rod give zero clearance versus 0.05 mm radial in both STEP pairs.",
+      "impact": "An unrestrained tall wedge setup can shift. Depth from raw top leaves the arm high. Angle error of 0.25° moves a crossing about 1.7 mm.",
+      "action": "Dimension mirrored axes from foot, front and inner face. Show fixed wedge, side stops, clamp pads over solid stock, flat entry support, press daylight, quill and chip clearance. Define floor, glue allowance and fit under humidity.",
+      "test": "Verify press and bit limits with manufacturer guidance. Dry sweep spindle, chuck and clamps, then section mirrored coupons and check two seated rods against a common yoke gauge at z=660."
+    },
+    {
+      "id": "LY04",
+      "severity": "blocker",
+      "status": "needs-test",
+      "title": "The five setups cannot establish joint capacity",
+      "location": "arm_pull, yoke_pull, socket, frame_joint and soundboard test files · assembly 2–8 and 12–17",
+      "evidence": "Ideal 13-string sum 481.28 N. Yoke resultant (−0.46,−12.41,−480.86) N versus (0,−22,−490). Half loads are plausible screens. A fixed foot suppresses rocking and a fixed front suppresses panel motion. The arm loads a fillet and bore. Neither proves glue or lower ledge contact. No solved results.",
+      "impact": "Yoke roll can pry the notch, split a socket or peel a side foot even with modest axial stress. Cord turns are schematic.",
+      "action": "Resolve eccentric loads through housing, dowel, glued arm, socket, side, foot pins and both skins to base. Compare with tail reactions. Model long-term directional properties and joint compliance.",
+      "test": "Meet documented joint margins and displacement limits in for-analysis.md with reaction balance and validated bond and bearing data. Confirm with isolated joints before full loading."
+    },
+    {
+      "id": "LY05",
+      "severity": "blocker",
+      "status": "open",
+      "title": "No controlled path for saddle roughing or upright routing",
+      "location": "1.1, 1.14 · base step 3, assembly 7, 9, 19",
+      "evidence": "The 101.6 mm radius runs along x with 14.075 mm crown across 103.188 mm assembled depth. Bare base spans only 95.25 mm. Flare begins at |x|=80 with R45 transition. A single transverse template cannot guide a straight blade through the changing ends. Optional CNC stands the frame on this relieved surface.",
+      "impact": "The cut can overshoot the flare or the frame can rock under the cutter. No swept setup supplied.",
+      "action": "Specify roughing direction and waste stops, support the flat top in a restrained cradle and give flare sections with panel blend datums. For upright work locate on fixed blocks with positive restraint and show full tool, holder and clamp clearance.",
+      "test": "Verify setup against actual equipment limits and dry travel. Check scrap center and end profiles including panel edges, then use a padded inert mockup for seated rocking and wrist reach."
+    },
+    {
+      "id": "LY06",
+      "severity": "major",
+      "status": "open",
+      "title": "Top carving allowance exceeds blank thickness",
+      "location": "1.4 · Buy, top steps 1–2",
+      "evidence": "STEP rotated about x by atan(74/95.25) measures 164 × 150.17 × 47.083 mm. The 47.625 mm blank leaves 0.542 mm normal before surfacing. Even 3.175 mm vertical waste needs 2.51 mm normal. Length leaves 1.10 mm total.",
+      "impact": "The finished solid fits nominally but the instructed rough state cannot retain that allowance.",
+      "action": "Specify dressed oversize stock and a dimensioned sloped section with end trimming and saw loss.",
+      "test": "Nest the rough envelope including allowances within measured stock and verify both end dowel lands."
+    },
+    {
+      "id": "LY07",
+      "severity": "major",
+      "status": "open",
+      "title": "Notch depth conflicts with the stringing rule",
+      "location": "1.18, 1.25, 1.43–55 · bone_strip, nut_strip, assembly 26–27",
+      "evidence": "Bone center depth 4.5−(4.55−0.6)=0.55 mm and nut depth 2.7−(2.9−0.6)=0.40 versus half gauges 0.225–0.425. STEP outer strings clear bone by 0.050/0.045 mm and share 0.013/0.022 mm³ with nut despite mesh summary. Flexible paths can settle.",
+      "impact": "Modeled endpoints do not demonstrate a clean witness point. Pinching, buzz or lateral movement changes tuning.",
+      "action": "Give gauge-specific polished seats and a slack filing sequence. Mark bridge line before closing the box.",
+      "test": "Check both extremes and center under controlled load for single bearing, free tuning, stable spacing and no buzz or cutting."
+    },
+    {
+      "id": "LY08",
+      "severity": "major",
+      "status": "needs-test",
+      "title": "String service limits and dynamics factors are unverified",
+      "location": "main.asm, string.part, try_it.tab · assembly 28",
+      "evidence": "A4 Ø0.45 at 542.206 mm needs 41.28 N or 259.5 MPa nominal. Simulator factors 0.8928–0.9263 give about 439 N if for_dynamics is unity. No loaded linear densities, creep or knot ratings.",
+      "impact": "The treble may slip, stretch or break first. Simulator pitch cannot establish physical reserve.",
+      "action": "Specify rated strings and reference tuning, explain scale factors and set stop limits for each tuning pass.",
+      "test": "Verify measured mass per loaded length and guarded tension versus pitch through dwell for every gauge, including knots and bends, within qualified limits."
+    },
+    {
+      "id": "LY09",
+      "severity": "major",
+      "status": "needs-test",
+      "title": "Bridge foot reactions and sinking remain unverified",
+      "location": "1.15–18 · soundboard.test, assembly 5, 8, 23",
+      "evidence": "Calculated +72.65 N into board versus three equal 37 N spots. The setup omits brace compliance and tangential load. STEP bridge and brace touch opposite faces at z=122 with zero common volume. Brace clears 1.2 by 14.98 mm.",
+      "impact": "A higher total does not bound a single loaded foot, tipping or creep of the perforated spruce.",
+      "action": "Resolve three contact patches, brace bond and actual rim stiffness with the freestanding bridge.",
+      "test": "Check reaction balance, no lift or sliding and ≤1.5 mm deflection at the declared load and dwell, then measure on a braced sample."
+    },
+    {
+      "id": "LY10",
+      "severity": "major",
+      "status": "open",
+      "title": "Buy list omits installed consumables and pins",
+      "location": "build_it.tab buy and flexible lists · 1.6–13, 1.41–55",
+      "evidence": "Plan omits eight bought fluted birch Ø9.525 × 38.1 pins, two waxed linen lashings and 13 nylon lengths. Walnut locking dowels are separate. Flexible names and source designations do not specify purchase cuts.",
+      "impact": "Wrong pins or short ties can interrupt glue-up or stringing.",
+      "action": "List pin count, cord length per crossing with knot, gauge schedule and cut lengths including tie and winding waste.",
+      "test": "Reconcile dry kit against all 55 occurrences including two laminated sides from four boards and one trial winding per gauge."
+    },
+    {
+      "id": "LY11",
+      "severity": "minor",
+      "status": "open",
+      "title": "Arm length needs a finishing datum",
+      "location": "arm.part · arm step 1",
+      "evidence": "19½ in is 495.30 mm while 63.5 + 428.45/cos(3.5°) gives 492.75 mm. Extra length may be turning waste.",
+      "impact": "Referencing a tip can shift the housing.",
+      "action": "Label rough length and mark from seated foot.",
+      "test": "Confirm both crossing centers at z=660 after dry seating."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instrument": "Greek lyre",
+  "revision": "B",
+  "date": "2026-12-29",
+  "original": "lyre-revision-B.zip",
+  "original_sha256": "526a24f88218b846803dd547f698b9385df8770647ec3f86282a21dcb857c195",
+  "tracked": "lyre-revision-B.zip",
+  "tracked_sha256": "526a24f88218b846803dd547f698b9385df8770647ec3f86282a21dcb857c195",
+  "manifest": "files.sha256",
+  "manifest_entries": 56,
+  "designer_response": "findings-response.md"
+}
