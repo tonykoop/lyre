@@ -84,3 +84,9 @@ load, detune and revise the structure before continuing.
 ## License
 
 [CC BY 4.0](LICENSE) - see LICENSE for details.
+
+## December 29, 2026 design review
+
+[Revision B packet and engineering review](docs/reviews/2026-12-29/README.md) · **REVISE** · 13-string Greek lyre.
+
+The verdict applies to this dated export only. Earlier studies retain their own dimensions and evidence. Fabrication and use remain unapproved.
